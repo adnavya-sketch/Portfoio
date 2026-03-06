@@ -1,2 +1,2 @@
-# Portfoio
+# Portfolio
 Interactive narrative 
